@@ -1,0 +1,10 @@
+/images
+/package-lock.json
+/package.json
+/playwright.config.js
+/router
+/server
+/styles
+/templates
+/test-results
+/util
